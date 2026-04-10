@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Solway:wght@300;400;500;700;800&family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+html, body{
+height: 100%;
+width: 100%;
+}
+.card{
+    height: 100%;
+    width: 100%;
+    background-image: url("sky.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.box{
+    height: 90%;
+    width: 470px;
+    background-color: rgba(8, 8, 54, 0.7);
+    border-radius: 5px;
+    color: white;
+    padding: 40px 35px;
+   text-align: center;
+}
+.search{
+    width: 100%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+.search input{
+    border-radius: 30px;
+    border: none;
+    outline: 0;
+    font-size: 18px;
+    padding: 10px 25px;
+   color: #111;
+   height:50px ;
+   flex:1;
+   margin-right: 16px;
+}
+.search i{
+    cursor: pointer;
+}
+.weather img{
+    width: 100px;
+    height: 150px;
+    margin-top: 15px;
+}
+.weather h1{
+    font-size: 70px;
+    font-weight: 600;
+    margin-top: -20px;
+}
+.weather h2{
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: -30px;
+}
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -50px;
+}
+.col{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    margin-top: 70px
+}
+.col img{
+    width: 50px;
+    height: 100px;
+    margin-right: 20px;
+}
+.col p{
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+.weather{
+    display: none;
+}
